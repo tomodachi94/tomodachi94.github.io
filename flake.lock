@@ -3,11 +3,11 @@
     "ai-robots-txt": {
       "flake": false,
       "locked": {
-        "lastModified": 1795320718,
-        "narHash": "sha256-SF8nDM4ViqHgU1OQ8ZLoYIiRLZ2z8juUc9csV4pduEg=",
+        "lastModified": 1796526459,
+        "narHash": "sha256-xF0iVYFg0Wa6u87+5izXvpQ8PwJ1mi7Pp5dsBw9n93M=",
         "owner": "ai-robots-txt",
         "repo": "ai.robots.txt",
-        "rev": "eba7fddcfdac4ab9c079322464422c5c41af8f44",
+        "rev": "9dcef9f6c13ff500c3f31d0984f22e89db2c4454",
         "type": "github"
       },
       "original": {
